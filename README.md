@@ -1,4 +1,4 @@
-# power_meter
+# Custom DFU demo
 This sample demostrate how to develop your own protocol to perferm dfu with mcuboot, both external and internal flash dfu are supported.
 By default the transfer layer is UART, you can use any methods to transfer new image such as ble, spi,i2c, as long as you store the new image in the mcuboot_secondary.
 please refer to bellow test procedure to test the features.
